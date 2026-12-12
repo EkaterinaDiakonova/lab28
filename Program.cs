@@ -160,20 +160,52 @@
 //     }
 // }
 
-Console.WriteLine("Задача А");
-int[] ids = { 103, 107, 101, 112, 105, 109 };
-int target = 105;
-int index = -1;
-for (int i = 0; i < ids.Length; i++){
-    if (ids[i] == target){
-            index = i;
-            break;
-        }
-    }
-    if (index >= 0){
-        Console.WriteLine($"Число найдено. Индекс: {index}");
-    }
-    else{
-        Console.WriteLine("Число не найдено.");
-    }
-    
+// Console.WriteLine("Задача А");
+// int[] ids = { 103, 107, 101, 112, 105, 109 };
+// int target = 105;
+// int index = -1;
+// for (int i = 0; i < ids.Length; i++){
+//     if (ids[i] == target){
+//             index = i;
+//             break;
+//         }
+//     }
+//     if (index >= 0){
+//         Console.WriteLine($"Число найдено. Индекс: {index}");
+//     }
+//     else{
+//         Console.WriteLine("Число не найдено.");
+//     }
+
+// Console.WriteLine("Вариант 8");    
+// int[] numbers = { 81, 24, 6, 39, 12, 58, 17 };
+// int target = 24 ; 
+// Console.WriteLine("Исходный массив:");
+// Console.WriteLine(string.Join(", ", numbers));
+// Array.Sort(numbers);
+// Console.WriteLine("Отсортированный массив:");
+// Console.WriteLine(string.Join(", ", numbers));
+
+// int left = 0;
+// int right = numbers.Length - 1;
+// int index = -1;
+
+// while (left <= right){
+//     int mid = left + (right - left) / 2;
+//     if (numbers[mid] == target){
+//         index = mid;
+//         break;
+//     }
+//     else if (numbers[mid] < target){
+//         left = mid + 1;
+//     }
+//     else{
+//         right = mid - 1;
+//     }
+// }
+// if (index >= 0){
+//     Console.WriteLine($"Индекс найденного числа: {index}");
+// }
+// else{
+//     Console.WriteLine("Число не найдено.");
+// }
