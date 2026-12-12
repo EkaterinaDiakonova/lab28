@@ -135,27 +135,45 @@
 //     }
 // }
 
-class Program
-{
-    static void Main()
-    {
-        int[] numbers = { 31, 8, 42, 17, 3, 23, 12 };
+// class Program
+// {
+//     static void Main()
+//     {
+//         int[] numbers = { 31, 8, 42, 17, 3, 23, 12 };
 
-        Array.Sort(numbers);
+//         Array.Sort(numbers);
 
-        Console.WriteLine($"Массив: {string.Join(", ", numbers)}");
+//         Console.WriteLine($"Массив: {string.Join(", ", numbers)}");
 
-        int target = 12;
-        int index = Array.BinarySearch(numbers, target);
-        Console.WriteLine($"Поиск числа {target}. Индекс: {index}");
-        
-        if (index >= 0)
-        {
-            Console.WriteLine($"Число найдено. Индекс: {index}");
-        }
-        else
-        {
-            Console.WriteLine("Число не найдено.");
+//         int target = 12;
+//         int index = Array.BinarySearch(numbers, target);
+//         Console.WriteLine($"Поиск числа {target}. Индекс: {index}");
+
+//         if (index >= 0)
+//         {
+//             Console.WriteLine($"Число найдено. Индекс: {index}");
+//         }
+//         else
+//         {
+//             Console.WriteLine("Число не найдено.");
+//         }
+//     }
+// }
+
+Console.WriteLine("Задача А");
+int[] ids = { 103, 107, 101, 112, 105, 109 };
+int target = 105;
+int index = -1;
+for (int i = 0; i < ids.Length; i++){
+    if (ids[i] == target){
+            index = i;
+            break;
         }
     }
-}
+    if (index >= 0){
+        Console.WriteLine($"Число найдено. Индекс: {index}");
+    }
+    else{
+        Console.WriteLine("Число не найдено.");
+    }
+    
